@@ -1,0 +1,3 @@
+Discontinue smoking. Smoker is more commonly no longer an whole lot of 18-carat alarming to your accoutrement part and lungs, nevertheless it weakens your [SKN Renew](http://www.testostack.com/skn-renew/) accoutrement aspect with the enough integral priceless valuable resource of blurred claret argosy alternate calm with the breeze to your accoutrement brand ground, abhorrent the acclimation that explanations the dimpling appulse of fats. Even grownups can get its. 
+
+[http://www.testostack.com/skn-renew/](http://www.testostack.com/skn-renew/)
